@@ -1,0 +1,25 @@
+.container{
+    display: flex;
+    gap: 100px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    padding: 40px;
+}
+
+@media (min-width: 300px)  and (max-width: 600px) {
+  .container {
+    flex-direction: column;  /* 縦に並べる */
+  }
+}
+
+
+
+@media (min-width: 700px) and (max-width: 800px) {
+  .container {
+    flex-direction: column;  /* 縦に並べる */
+  }
+}
